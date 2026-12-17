@@ -278,7 +278,6 @@ body.home-page {
   border: 2px solid #dc143c;
   background: rgba(220, 20, 60, 0.12);
   font-family: 'Special Elite', "Courier New", Courier, "Lucida Console", monospace;
-  font-weight: 400;
   transition: background 160ms ease, color 160ms ease;
 }
 
@@ -431,7 +430,6 @@ body.home-page {
 .live-show__acts {
   display: inline-block;
   font-size: 12px;
-  font-weight: 400;
   letter-spacing: 0.04em;
 }
 
@@ -512,9 +510,6 @@ body.home-page {
 }
 
 .video-embed--placeholder {
-  display: flex;
-  align-items: center;
-  justify-content: center;
   overflow: hidden;
 }
 
@@ -968,11 +963,6 @@ body.home-page {
     transition: transform 1100ms cubic-bezier(.2,.9,.2,1), opacity 100ms ease-in-out;
   }
 }
-
-/* Import Special Elite font */
-@import url('https://fonts.googleapis.com/css2?family=Special+Elite&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap');
 
 @font-face {
   font-family: 'Old Rubber Stamp';
