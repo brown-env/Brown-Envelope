@@ -384,6 +384,7 @@ body.home-page, html.home-page {
   font-size: 15px;
   line-height: 1.4;
   color: #000;
+  font-weight: 700;
   letter-spacing: 0.06em;
   text-align: left;
 }
@@ -415,12 +416,14 @@ body.home-page, html.home-page {
 
 .live-show__venue-name {
   font-size: 20px;
+  font-weight: 700;
   letter-spacing: 0.04em;
 }
 
 .live-show__acts {
   display: inline-block;
   font-size: 12px;
+  font-weight: 400;
   letter-spacing: 0.04em;
 }
 
@@ -428,6 +431,7 @@ body.home-page, html.home-page {
   margin: 0;
   font-size: 15px;
   color: rgba(0, 0, 0, 0.75);
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.03em;
   text-align: right;
