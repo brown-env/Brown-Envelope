@@ -62,6 +62,10 @@ body.home-page, html.home-page {
   perspective-origin: center top;
 }
 
+.home-page .envelope-container {
+  transform: translateY(24px);
+}
+
 .envelope {
   position: relative;
   width: 100%;
