@@ -53,6 +53,10 @@ body.home-page, html.home-page {
   overflow: hidden;
 }
 
+body.home-page {
+  min-height: 100vh;
+}
+
 .envelope-container {
   position: relative;
   width: 300px;
